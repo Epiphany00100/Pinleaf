@@ -1,6 +1,12 @@
 # Pinleaf · 桌面随手记
 
-**[下载 Pinleaf.exe](https://github.com/d17370882066-blip/Pinleaf/raw/refs/heads/main/dist/Pinleaf.exe) · [版本说明](https://github.com/d17370882066-blip/Pinleaf/releases/latest) · [使用说明](使用说明.txt)**
+**[Download / 下载 Pinleaf.exe](https://github.com/Epiphany00100/Pinleaf/raw/refs/heads/main/dist/Pinleaf.exe) · [版本说明](https://github.com/Epiphany00100/Pinleaf/releases/latest) · [使用说明](使用说明.txt)**
+
+**Pinleaf** is a lightweight Windows app for sticky notes and pinned screenshots. Keep a figure from a paper in view while you write, compare two charts side by side, or capture a thought without switching away from your work.
+
+Download the standalone executable and double-click it to start. Click **+** to open another note, use the pin to keep it on top, or press **Ctrl + Space** to capture a region. Notes save automatically as local text files. Screenshots stay in memory until you save them as PNGs.
+
+Windows 10/11 x64 · .NET Framework 4.x · Simplified Chinese interface · [MIT License](LICENSE)
 
 打开就能写，点一下图钉就能边看资料边记录。Pinleaf 支持同时置顶多张便签和截图，适合对照论文图表、整理思路和临时记事。
 
@@ -8,7 +14,7 @@
 
 ## 开始使用
 
-1. 点击上方 **下载 Pinleaf.exe**，将文件保存到电脑。程序可单独运行，中文说明可从上方链接查看。
+1. 点击上方 **Download / 下载 Pinleaf.exe**，将文件保存到电脑。程序可单独运行，中文说明可从上方链接查看。
 2. 双击程序，直接输入。点击 **＋** 新建，点击图钉置顶，点击时钟找回历史便签。
 3. 点击相机或按 **Ctrl + 空格** 框选截图。拖动贴图可移动，滚轮可缩放。想保留原图，点击贴图上的保存按钮。
 
@@ -40,4 +46,6 @@
 
 生成的程序位于 `outputs\Pinleaf\Pinleaf.exe`。运行 `src\verify.exe` 可执行界面和存储回归测试。请先关闭正在使用的 Pinleaf，测试会短暂打开窗口，并在当前工作目录生成测试数据。
 
-**制作者 · Epiphany00100**
+## License · 许可证
+
+[MIT License](LICENSE) © 2026 Epiphany00100

@@ -1,0 +1,6 @@
+outputs/
+testdata/
+*.exe
+*.pdb
+src/*.png
+.vs/

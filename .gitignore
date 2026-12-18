@@ -4,3 +4,4 @@ testdata/
 *.pdb
 src/*.png
 .vs/
+!dist/Pinleaf.exe
